@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ayush Kumar Singh — Machine Learning Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:7C3AED&height=230&section=header&text=AYUSH%20KUMAR%20SINGH&fontSize=48&fontColor=F8FAFC&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20%7C%20PyTorch%20%7C%20Applied%20AI&descSize=18&descAlignY=60)
+![Ayush Kumar Singh — Machine Learning Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:F5F5F4,100:E7E5E4&height=230&section=header&text=AYUSH%20KUMAR%20SINGH&fontSize=48&fontColor=1C1917&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20%7C%20PyTorch%20%7C%20Applied%20AI&descSize=18&descAlignY=60)
 
 ### Entry-Level Machine Learning Engineer
 **Python · PyTorch · scikit-learn · Model Evaluation · Reproducible ML**
